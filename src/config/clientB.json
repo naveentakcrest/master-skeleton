@@ -1,0 +1,19 @@
+{
+  "clientId": "clientB",
+  "branding": {
+    "appName": "Client B Dashboard",
+    "logo": "/logos/clientB.png"
+  },
+  "layout": {
+    "type": "left",
+    "theme": "light"
+  },
+  "modules": {
+    "salesAgent": true,
+    "supportBot": false,
+    "analytics": true
+  },
+  "plugins": [
+    "clientB"
+  ]
+}

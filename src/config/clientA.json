@@ -1,0 +1,19 @@
+{
+  "clientId": "clientA",
+  "branding": {
+    "appName": "Client A Portal",
+    "logo": "/logos/clientA.png"
+  },
+  "layout": {
+    "type": "top",
+    "theme": "dark"
+  },
+  "modules": {
+    "salesAgent": false,
+    "supportBot": true,
+    "analytics": true
+  },
+  "plugins": [
+    "clientA"
+  ]
+}

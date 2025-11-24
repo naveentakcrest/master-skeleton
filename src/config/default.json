@@ -1,0 +1,17 @@
+{
+  "clientId": "default",
+  "branding": {
+    "appName": "Master Skeleton App",
+    "logo": "/logo192.png"
+  },
+  "layout": {
+    "type": "left", 
+    "theme": "light"
+  },
+  "modules": {
+    "salesAgent": false,
+    "supportBot": false,
+    "analytics": false
+  },
+  "plugins": []
+}
